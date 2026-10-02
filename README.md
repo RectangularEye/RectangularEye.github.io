@@ -104,6 +104,8 @@ IONCinema, 2011-2016
 
 ## press
 
+[‘There Are No Rules’ — A Talk with Musician Jordan Smith](https://www.1120press.com/post/there-are-no-rules-a-talk-with-musician-jordan-smith) 1120 Press, 2026\
+[Urge Surfer: New EP birthed from a nature retreat](https://thebuffalohive.com/music-box-roger-bryan-and-the-orphans-two-new-singles-and-thoughts-from-a-local-legend/) The Buffalo Hive, 2026\
 [Urge Surfer - Camb Club (review)](https://popoptica.com/2026/09/10/urge-surfer-camp-club/) Popoptica, 2026\
 [Urge Surfer – Camp Club (review)](https://buffablog.com/urge-surfer-camp-club/) BuffaBlog, 2026\
 [Urge Surfer Drop Camp Club](https://loudwomen.org/2026/08/31/urge-surfer-drop-camp-club/) Loud Women, 2026\
