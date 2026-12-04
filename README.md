@@ -32,6 +32,10 @@ located in Buffalo, NY
 [Reach](https://urgesurfer.bandcamp.com/album/reach)
 2022
 
+### Fledgling
+[Inner Voice](https://fledgling-buf.bandcamp.com/album/inner-voice)
+2026
+
 ### Stress Dolls
 [Forward](https://stressdolls.bandcamp.com/album/forward) 2022
 
